@@ -9,5 +9,6 @@ int main(void) {
     }
 
     printf("Sum: %d\n", sum);
+    printf("Done calculating.\n");
     return 0;
 }
