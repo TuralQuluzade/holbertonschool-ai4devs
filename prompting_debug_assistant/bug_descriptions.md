@@ -17,3 +17,8 @@
 **Intended Behavior**: Create an array of numbers from 0 to `num`, sum them using `reduce`, and divide the total by a divisor.
 **Issue Type**: Logical error and runtime/math logic error (division by zero).
 **Notes**: Missing `return` inside the `reduce` callback causes `totalAmount` to become `undefined`, and dividing by `0` results in `NaN` (instead of a valid quotient or throwing an explicit error).
+
+## Bug 5 – bug5.py
+**Intended Behavior**: Calculate the ratio of the sum of a list to a given count.
+**Issue Type**: Runtime exception (`ZeroDivisionError`).
+**Notes**: Dividing `total` by `count` when `count` is `0` raises a `ZeroDivisionError` at runtime.
