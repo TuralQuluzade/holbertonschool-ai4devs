@@ -8,3 +8,4 @@ for (let i = 0 ; i <= required.length ; i++){
         continue
     }
 }
+console.log(even)
