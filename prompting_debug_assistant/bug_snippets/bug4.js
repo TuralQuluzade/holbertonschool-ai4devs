@@ -6,6 +6,7 @@ function countAndDevide(num){
     const totalAmount = arr.reduce((acc , curr) =>{
         acc + curr
     },0)
+    console.log(totalAmount)
     return totalAmount / 0
 }
 countAndDevide(5)

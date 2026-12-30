@@ -9,3 +9,4 @@ for (let i = 0 ; i <= required.length ; i++){
     }
 }
 console.log(even)
+console.log(required)
